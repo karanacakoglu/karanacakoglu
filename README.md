@@ -1,83 +1,165 @@
-# Hi there! I'm Murat Karanacakoğlu 👋
+# Hi, I'm Murat Karanacakoğlu
 
-[cite_start]I am a passionate **Computer Science student** at **Ankara University** (Class of 2027)[cite: 5], dedicated to bridging the gap between theoretical research and practical applications in **Deep Learning**, **Computer Vision**, and **Machine Learning**.
+I am a senior Computer Science undergraduate at Ankara University,
+expected to graduate in June 2027.
+
+My primary research interests are Machine Learning and Deep Learning,
+with a particular focus on Scientific Machine Learning and Graph Neural
+Networks. I am interested in developing and evaluating computational
+methods for complex scientific problems in particle physics, medical
+imaging, and bioinformatics.
+
+I also explore quantum computing, with an emphasis on quantum information
+and the integration of classical and quantum machine learning approaches.
+
+## Research Interests
+
+- Machine Learning and Deep Learning
+- Scientific Machine Learning (SciML)
+- Graph Neural Networks and Geometric Deep Learning
+- Quantum Computing
+- Computer Vision and Medical Image Analysis
+- Bioinformatics and Radiogenomics
+---
+
+## Current Research
+
+### 01. Classical and Quantum Machine Learning Benchmark for Particle Track Reconstruction
+
+![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
+
+**Undergraduate Graduation Research Project**
+
+A comparative study of classical, quantum, and hybrid quantum-classical
+machine learning approaches for particle track reconstruction in
+high-energy physics.
+
+The research focuses on graph-based edge classification, identifying
+whether detector hits originate from the same particle using simulated
+particle collision data.
+
+The primary objective is to investigate the contribution of quantum
+components to predictive performance under controlled experimental
+conditions, while examining the influence of model architecture,
+feature representation, and computational complexity.
+
+**Model Families**
+
+- Classical Machine Learning
+- Multi-Layer Perceptrons (MLPs)
+- Graph Neural Networks (GNNs)
+- Quantum Support Vector Classification (QSVC)
+- Quantum Edge Networks (QENs)
+- Quantum Node Networks (QNoNs)
+- Hybrid Quantum-Classical Graph Neural Networks (QGNNs)
+
+**Research Scope**
+
+- Classical and quantum model benchmarking
+- Graph construction and edge classification
+- Geometric feature representation
+- Quantum circuit architecture and data encoding
+- Controlled ablation studies
+- Model capacity and parameter-matched comparisons
+- Statistical significance and uncertainty estimation
+- Computational efficiency and scalability
+- Experimental reproducibility
+- Cross-dataset generalization
+
+**Datasets:** TrackML and planned ColliderML replication
+
+**Research Areas:** Machine Learning, Deep Learning, Graph Neural
+Networks, Quantum Machine Learning, Scientific Machine Learning,
+High-Energy Physics
+
+[Research Repository](https://github.com/karanacakoglu/trackml-quantum-benchmark)
+·
+[Study Protocol](https://github.com/karanacakoglu/trackml-quantum-benchmark/blob/main/PREREGISTRATION.md)
+·
+[Evaluation Protocol](https://github.com/karanacakoglu/trackml-quantum-benchmark/releases/tag/v1.0.0-evaluation-freeze)
 
 ---
 
-### 🔬 Research & Technical Interests
-- **Medical AI:** 3D Segmentation (BraTS), Pneumonia Detection (Chest X-Ray)
-- [cite_start]**Computer Vision:** Transfer Learning, Image Classification (ResNet50/18) [cite: 10, 15]
-- [cite_start]**Predictive Analytics:** Ensemble Learning (CatBoost), ANN, and Feature Engineering [cite: 18, 19]
-- [cite_start]**Deployment:** Developing interactive ML tools using Streamlit [cite: 30]
+### 02. Quantum Teleportation and Entanglement Swapping
+
+![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
+
+**Quantum Information Research**
+
+Investigating the theoretical foundations and performance of quantum
+teleportation and entanglement swapping using path-entangled quantum
+states.
+
+The research explores how source parameters and environmental noise
+influence entanglement distribution and quantum state transfer.
+
+**Research scope**
+
+- Quantum teleportation protocols
+- Entanglement swapping
+- Path-entangled quantum states
+- Source parameter control
+- Quantum noise and decoherence
+- Analytical modeling and numerical simulation
+
+**Fields:** Quantum Information Theory, Quantum Communication,
+Quantum Entanglement
 
 ---
 
-### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+### 03. Deep Learning and Radiogenomics for Glioma Analysis
+
+![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
+
+**Medical Imaging and Radiogenomics Research**
+
+Investigating the relationship between multimodal MRI characteristics
+and molecular biomarkers in glioma patients through deep learning
+and quantitative medical image analysis.
+
+The research examines tumor segmentation, radiomic feature extraction,
+and the reproducibility of predictive modeling pipelines.
+
+**Research scope**
+
+- Multimodal MRI processing
+- 3D brain tumor segmentation
+- Comparative analysis of deep learning architectures
+- Radiomic feature extraction
+- Molecular biomarker prediction
+- Cross-cohort evaluation and reproducibility
+
+**Molecular targets**
+
+- IDH mutation
+- MGMT promoter methylation
+- 1p/19q codeletion
+
+**Datasets:** UCSF-PDGM and UPENN-GBM
+
+**Fields:** Deep Learning, Medical Image Computing,
+Radiomics, Radiogenomics
 
 ---
 
-## 🚀 Highlighted Research Projects
+## Selected Previous Projects
 
-### 🧠 1. Brain Tumor Segmentation (BraTS Challenge) | [Work in Progress]
-**Objective:** Developing an automated 3D medical image segmentation pipeline to identify brain tumor sub-regions using Multi-modal MRI scans.
-- **Architectures:** Implementing **UNet** and **ResUNet** models for voxel-wise semantic segmentation.
-- **Complex Data:** Processing **BraTS** datasets involving T1, T1ce, T2, and FLAIR MRI modalities.
-- **Advanced Metrics:** Implementing **Dice Loss** to address extreme class imbalance.
-👉 [View Progress on GitHub](https://github.com/karanacakoglu/Brain-Tumor-Segmentation-BraTS-Challenge-)
-
----
-
-### 🫁 2. Pneumonia Detection from Chest X-Rays (Deep Learning)
-**Objective:** Automated diagnostic tool for clinical decision-making using Chest X-Ray images.
-- **Architecture:** Leveraged **ResNet18** with **Transfer Learning** for efficient medical image classification.
-- [cite_start]**Optimization:** Focused on faster training times and lower memory footprint[cite: 10].
-👉 [View Full Project Repository](https://github.com/karanacakoglu/ImgClassifierwithResNet18)
+| Project | Research Area | Technologies |
+|---------|---------------|--------------|
+| [Brain Tumor Segmentation](https://github.com/karanacakoglu/Brain-Tumor-Segmentation-BraTS-Challenge-) | Medical Imaging | U-Net, ResUNet, PyTorch |
+| [Cell Tracking and Segmentation](https://github.com/karanacakoglu/U373_Tracking_Project) | Biomedical Imaging | U-Net, OpenCV |
+| [Pneumonia Detection](https://github.com/karanacakoglu/ImgClassifierwithResNet18) | Computer Vision | ResNet18 |
+| [Rice Variety Classification](https://github.com/karanacakoglu/Rice-Variety-Classifier) | Image Classification | ResNet50 |
+| [ING HUB Datathon](https://github.com/karanacakoglu/Project-ING-HUB-Datathon-Customer-Churn-Prediction-ANN-CatBoost-) | Predictive Modeling | ANN, CatBoost |
+| [Credit Status Prediction](https://github.com/karanacakoglu/Credit-Status-Prediction) | Machine Learning | Ensemble Learning |
 
 ---
 
-### 🔬 3. Automated Cell Tracking & Segmentation (U373 Challenge)
+## Contact
 
-* **Objective:** Developing an automated end-to-end pipeline to segment and track glioblastoma-astrocytoma cells in phase-contrast microscopy videos.
-* **Architectures:** Implementing a custom **UNet** architecture for high-fidelity pixel-wise semantic segmentation and cell detection.
-* **Dynamic Tracking:** Integrated a **Centroid Tracking** algorithm with Euclidean distance logic to assign persistent IDs and visualize cell migration trajectories.
-* **Advanced Metrics:** Employed a hybrid **Dice Loss** and **BCE Loss** strategy to overcome low-contrast detection challenges, achieving a **0.99+ confidence score**.
-* **Real-time Analysis:** Engineered features for live velocity (pixels/frame) estimation and automated `.mp4` video encoding of the annotated tracking results.
+- **Email:** [mkaranacak52@gmail.com](mailto:mkaranacak52@gmail.com)
+- **LinkedIn:** [Murat Karanacakoğlu](https://www.linkedin.com/in/murat-karanacako%C4%9Flu-0b595a286/)
+- **Location:** Ankara, Türkiye
 
-👉 **[View Full Project on GitHub](https://github.com/karanacakoglu/U373_Tracking_Project/tree/master)**
-
----
-
-### 🌾 4. Rice Variety Classification (Deep Learning - ResNet50)
-**Objective:** State-of-the-art model to distinguish five premium rice varieties using deep CNNs.
-- [cite_start]**Architecture:** Leveraged **ResNet50** utilizing its 50-layer depth for high-level feature extraction[cite: 15].
-- [cite_start]**Computer Vision:** Classified **Arborio, Basmati, Ipsala, Jasmine, and Karacadag** with high precision[cite: 16].
-- [cite_start]**Dataset:** Utilized the **Rice Image Dataset** (Kaggle/Murat Koklu)[cite: 17].
-👉 [View Full Project Repository](https://github.com/karanacakoglu/Rice-Variety-Classifier)
-
----
-
-## 📊 Data Science & Predictive Analytics
-
-### 🏛️ Financial Customer Churn Prediction (ING HUB Datathon)
-- [cite_start]**Hybrid Modeling:** Integrated **ANN** and **CatBoost** to handle complex non-linear banking data[cite: 18].
-- [cite_start]**Feature Engineering:** Focused on transaction trends to optimize **AUC**[cite: 19].
-👉 [View Full Project Repository](https://github.com/karanacakoglu/Project-ING-HUB-Datathon-Customer-Churn-Prediction-ANN-CatBoost-)
-
-### 💳 Comparative Credit Status Prediction
-- **Benchmarking:** Evaluated 9 different models (XGBoost, LGBM, SVM, K-NN, etc.) for loan approval.
-👉 [View Full Project Repository](https://github.com/karanacakoglu/Credit-Status-Prediction)
-
-### 🎙️ Voice Gender Prediction (SVM Focus)
-- **Acoustic Analysis:** Leveraged **SVM** to achieve high-precision classification on statistical voice features.
-👉 [View Full Project Repository](https://github.com/karanacakoglu/Voice-Gender-Prediction)
-
----
-
-### 📫 Let's Connect!
-- 📧 **Email:** [mkaranacak52@gmail.com](mailto:mkaranacak52@gmail.com)
-- 💼 **LinkedIn:** [Murat Karanacakoğlu](https://linkedin.com/in/murat-karanacakoğlu-0b595a286/)
+I am open to research collaborations and graduate research opportunities
+in quantum computing and scientific machine learning.
